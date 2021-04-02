@@ -1,6 +1,6 @@
 # Dorylus
 
-## [Artifact](./artifact/Artifact.md)
+## [Artifact](./Artifact.md)
 
 Previous page: *None* | Next page: [1. Manage EC2 Clusters](./1.%20Manage%20EC2%20Clusters) | Home: [Home](./Home)
 
