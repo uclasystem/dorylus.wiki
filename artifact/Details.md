@@ -10,7 +10,7 @@ For dependencies, run the following two commands:
 sudo apt install awscli
 sudo apt install python3-venv
 
-git clone https://github.com/uclasystem/Dorylus.git
+git clone https://github.com/uclasystem/dorylus.git
 
 cd dorylus/
 python3 -m venv venv

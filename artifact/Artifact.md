@@ -32,8 +32,8 @@ and running Dorylus.
 
 To start run the following commands:
 ```
-source venv/bin/activate
 cd dorylus/
+source venv/bin/activate
 ```
 
 ### Running Dorylus
