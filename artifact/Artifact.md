@@ -9,7 +9,7 @@ running the experiments.
 also provide detailed descriptions of how to set up Dorylus with your
 own AWS account, as well as detailed descriptions of all the different
 functionality that we currently automate. (Available at
-[Running Dorylus from Scratch](./Details)
+[Running Dorylus from Scratch](./Details))
 
 Our goal is to reconstruct the key results from our paper, so we focus
 on Figure 5 and Figure 6, comparing different levels of asynchrony, as
@@ -46,6 +46,12 @@ These scripts will deal with:
 - Compiling Dorylus
 - Running the Benchmark
 
+**Important Note:** As we provide access to our instance to run the experiments,
+running the system while another reviewer is using it will lead to their
+results and cluster information being overwritten.
+We ask that if possible, reviewers find some way not to run their
+experiments simultaneously.
+
 While we automate these steps to facilitate the job of reviewers, we will provide
 descriptions of each step for anyone that is interested and also for those
 without access to the EC2 resources we provide directly.
@@ -58,6 +64,7 @@ After it is completed, the output of each context will be collected in the
 following files:
 - `graphserver-out.txt`
 - `weightserver-out.txt`
+If these already exist, they probably belong to a different reviewer.
 
 **Kicking the Tires:**
 To test that everything is configured correctly, please run the command:
@@ -83,8 +90,10 @@ command
 ```
 which will terminate all the `graph` and `weight` servers and reset the cluster.
 
-If this is working properly, please either move on to the **Detailed
-Instructions** section to produce the results for the remaining figures.
+
+### Moving Forward
+If this is working properly, please either move on to the **Detailed Instructions**
+section to produce the results for the remaining figures.
 Optionally, look at the [Running Dorylus from Scratch](./Details)
 sections to get a clearer picture of what is happening within the scripts.
 We provide sections describing the following:
@@ -99,9 +108,8 @@ The next few sections will give in depth instructions of how to use the
 benchmarking scripts to run the experiments in the paper as well as
 to collect the data needed to reproduce the figures.
 
-Before you move on to the full experiments we want to make you aware
-of some possible (minor) issues that are possible when running experiments.
-See the section below for details.
+As you move on to the full experiments please keep in mind the **Common Issues**
+mentioned above in case the problem arises again.
 
 See each of these sections for instructions on how to reproduce results:
 ## [Figure 5/Figure 6 - Sync/Async Training Comparisons](./Figure5)
