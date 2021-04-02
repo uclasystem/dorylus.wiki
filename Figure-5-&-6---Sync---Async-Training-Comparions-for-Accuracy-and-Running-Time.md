@@ -1,4 +1,3 @@
-# Figure 5 & 6 - Sync / Async Training Comparions for Accuracy and Running Time
 Back to [Artifact (Home)](./Artifact)
 
 ## Goal
