@@ -70,16 +70,16 @@ python3 -m ec2man allocate --ami [AMI] --type [ec2 instance type] --cnt [# serve
 
 We have provided a base AMI in the AWS region `us-east-2` that has all the
 dependencies required for Dorylus.
-- For the serverless based backend: `ami-08477dd167d8aa2ab`
-- For the CPU based backend: `ami-017bfc12dd7b9b4e1`
-- For the GPU based backend: `ami-0e54e0f9fe99631d5`
-- For the Weight Server: `ami-083979a51a5ae96c7`
+- For the serverless based backend: `ami-07aec0eb32327b38d`
+- For the CPU based backend: `ami-04934e5a63d144d88`
+- For the GPU based backend: `ami-01c390943eecea45c`
+- For the Weight Server: `ami-0901fc9a7bc310a8a`
 
 For example to create a group of 4 serverless graph servers that use the c5.xlarge
 instance type and 2 weight servers of type c5.large, run
 ```
-python3 -m ec2man allocate --ami ami-08477dd167d8aa2ab --type c5.xlarge --cnt 4 --ctx graph
-python3 -m ec2man allocate --ami ami-083979a51a5ae96c7 --type c5.large --cnt 2 --ctx weight
+python3 -m ec2man allocate --ami ami-07aec0eb32327b38d --type c5.xlarge --cnt 4 --ctx graph
+python3 -m ec2man allocate --ami ami-0901fc9a7bc310a8a --type c5.large --cnt 2 --ctx weight
 ```
 
 This should add entries into the `ec2man/machines` file, and now the cluster should
