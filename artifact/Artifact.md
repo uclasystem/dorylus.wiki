@@ -113,4 +113,4 @@ mentioned above in case the problem arises again.
 
 See each of these sections for instructions on how to reproduce results:
 ## [Figure 5/Figure 6 - Sync/Async Training Comparisons](./Figure-5-&-6---Sync---Async-Training-Comparions-for-Accuracy-and-Running-Time)
-## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table3)
+## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table-3-&-Figure-7-Comparing-Performance-and-Cost-of-Dorylus-Variants)
