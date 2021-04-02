@@ -16,7 +16,7 @@ Welcome! This is the Wiki page for our Dorylus, a *Scalable*, *Resource-efficien
 3. [Prepare Input Dataset](./3.%20Prepare%20Input%20Dataset)
 
 4. [Setup Lambda Functions](./4.%20Setup%20Lambda%20Functions)  
-[Setup GPU Servers * (Alternative)](./4*. Setup GPU Server (Alternative))
+[Setup GPU Servers * (Alternative)](./4*.%20Setup%20GPU%20Server%20(Alternative))
 
 5. [Run Dorylus](./5.%20Run%20Dorylus)
 
