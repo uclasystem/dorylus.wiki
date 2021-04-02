@@ -9,7 +9,7 @@ running the experiments.
 also provide detailed descriptions of how to set up Dorylus with your
 own AWS account, as well as detailed descriptions of all the different
 functionality that we currently automate. (Available at
-[Running Dorylus from Scratch](./Details))
+[Running Dorylus from Scratch](./Details)
 
 Our goal is to reconstruct the key results from our paper, so we focus
 on Figure 5 and Figure 6, comparing different levels of asynchrony, as
@@ -104,7 +104,5 @@ of some possible (minor) issues that are possible when running experiments.
 See the section below for details.
 
 See each of these sections for instructions on how to reproduce results:
-## [Figure 5 & 6 - Sync/Async Training Comparisons](./Figure5)
+## [Figure 5/Figure 6 - Sync/Async Training Comparisons](./Figure5)
 ## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table3)
-
-
