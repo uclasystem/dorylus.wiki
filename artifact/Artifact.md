@@ -9,7 +9,7 @@ running the experiments.
 also provide detailed descriptions of how to set up Dorylus with your
 own AWS account, as well as detailed descriptions of all the different
 functionality that we currently automate. (Available at
-[Running Dorylus from Scratch](./Details.md))
+[Running Dorylus from Scratch](./Details))
 
 Our goal is to reconstruct the key results from our paper, so we focus
 on Figure 5 and Figure 6, comparing different levels of asynchrony, as
@@ -63,7 +63,7 @@ dataset for 10 epochs.
 
 If this is working properly, please either move on to the **Detailed
 Instructions** section to produce the results for the remaining figures.
-Optionally, look at the [Running Dorylus from Scratch](./Details.md)
+Optionally, look at the [Running Dorylus from Scratch](./Details)
 sections to get a clearer picture of what is happening within the scripts.
 We provide sections describing the following:
 - Managing a Dorylus cluster with our `ec2man` python module
@@ -82,8 +82,8 @@ of some possible (minor) issues that are possible when running experiments.
 See the section below for details.
 
 See each of these sections for instructions on how to reproduce results:
-## [Figure 5 & 6 - Sync/Async Training Comparisons](./Figure5.md)
-## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table3.md)
+## [Figure 5 & 6 - Sync/Async Training Comparisons](./Figure5)
+## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table3)
 
 
 # Common Issues and Their Fixes

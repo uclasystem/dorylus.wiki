@@ -1,5 +1,5 @@
 # Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants
-Back to [Artifact (Home)](./Artifact.md)
+Back to [Artifact (Home)](./Artifact)
 
 ## Goal
 The goal of these experiments is to compare the performance and cost of the different

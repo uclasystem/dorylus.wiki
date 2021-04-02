@@ -1,5 +1,5 @@
 # Running Dorylus from Scratch
-Back to [Artifact (Home)](./Artifact.md)
+Back to [Artifact (Home)](./Artifact)
 
 If running Dorylus from your own instance, first you will need to get
 the dependencies and then you will need to configure your AWS account.

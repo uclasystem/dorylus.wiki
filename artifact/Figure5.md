@@ -1,5 +1,5 @@
 # Figure 5 & 6 - Sync / Async Training Comparions for Accuracy and Running Time
-Back to [Artifact (Home)](./Artifact.md)
+Back to [Artifact (Home)](./Artifact)
 
 ## Goal
 The goal of this experiment is to compare the convergence speed of three versions of Dorylus, a synchronous version with full intra-layer pipelining (pipe), and two asynchronous versions using s = 0 and s = 1 as the staleness values over Reddit-small, Amazon, and Reddit-large graphs.
