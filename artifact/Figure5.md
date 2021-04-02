@@ -8,7 +8,9 @@ The goal of this experiment is to compare the convergence speed of three version
 
 Step 1: we first run Dorylus-pipe to convergence (which is 100 epochs for reddit-small):
 
-`./benchmarks/run-reddit-gcn --st 0 --e 100`
+```bash
+./benchmarks/run-reddit-gcn --st 0 --e 100
+```
 
 Collect the accuracy data per epoch reported by the weight server from `weightserver-out.txt` to plot fig 5, and **use the final accuracy as the `<target acc>`** in following Reddit-small experiments.
 
@@ -16,13 +18,17 @@ Collect the average running time per epoch reported by the graph server from `gr
 
 Step 2: run async (s=0) version with target accuracy:
 
-`./benchmarks/run-reddit-gcn --st 0 --s 0 --t <target acc>`
+```bash
+./benchmarks/run-reddit-gcn --st 0 --s 0 --t <target acc>
+```
 
 Again, collect the accuracy data per epoch from `weightserver-out.txt` and average running time per epoch from `graphserver-out.txt`. Note that to plot figure 6 we only need the `Average async epoch time` fields.
 
 Step 3: run async (s=1) version with target accuracy:
 
-`./benchmarks/run-reddit-gcn --st 0 --s 1 --t <target acc>`
+```bash
+./benchmarks/run-reddit-gcn --st 0 --s 1 --t <target acc>
+```
 
 The data collection procedure is similar to that in Step 2.
 
@@ -35,19 +41,25 @@ The methodology is the same as the experiments on Reddit-small, but note that it
 
 Step 1: run Dorylus-pipe to convergence (70 epochs):
 
-`./benchmarks/run-amazon-gcn --st 0 --e 70`
+```bash
+./benchmarks/run-amazon-gcn --st 0 --e 70
+```
 
 As we have done in the Reddit-small experiments, we collect the accuracy data and average epoch time data from `weightserver-out.txt` and `graphserver-out.txt`. Record the final accuracy as the `<target acc>` in following Amazon experiments.
 
 Step 2: run async (s=0) version with target accuracy:
 
-`./benchmarks/run-amazon-gcn --st 0 --s 0 --t <target acc>`
+```bash
+./benchmarks/run-amazon-gcn --st 0 --s 0 --t <target acc>
+```
 
 Collect the accuracy data and average epoch time data similarly.
 
 Step 3: run async (s=1) version with target accuracy:
 
-`./benchmarks/run-amazon-gcn --st 0 --s 1 --t <target acc>`
+```bash
+./benchmarks/run-amazon-gcn --st 0 --s 1 --t <target acc>
+```
 
 Collect the accuracy data and average epoch time data similarly.
 
@@ -60,19 +72,25 @@ The experiments still follow the same methodology. It takes Dorylus-pipe 95 epoc
 
 Step 1: run Dorylus-pipe to convergence (95 epochs):
 
-`./benchmarks/run-reddit-large-gcn --st 0 --e 95`
+```bash
+./benchmarks/run-reddit-large-gcn --st 0 --e 95
+```
 
 As we have done in the Reddit-small experiments, we collect the accuracy data and average epoch time data from `weightserver-out.txt` and `graphserver-out.txt`. Record the final accuracy as the `<target acc>` in following Amazon experiments.
 
 Step 2: run async (s=0) version with target accuracy:
 
-`./benchmarks/run-reddit-large-gcn --st 0 --s 0 --t <target acc>`
+```bash
+./benchmarks/run-reddit-large-gcn --st 0 --s 0 --t <target acc>
+```
 
 Collect the accuracy data and average epoch time data similarly.
 
 Step 3: run async (s=1) version with target accuracy:
 
-`./benchmarks/run-reddit-large-gcn --st 0 --s 1 --t <target acc>`
+```bash
+./benchmarks/run-reddit-large-gcn --st 0 --s 1 --t <target acc>
+```
 
 Collect the accuracy data and average epoch time data similarly.
 
