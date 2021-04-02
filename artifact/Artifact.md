@@ -30,6 +30,12 @@ However, we have provided the instructions on setting up a machine
 (which does not have to be an EC2 instance) for getting the dependencies
 and running Dorylus.
 
+To start run the following commands:
+```
+source venv/bin/activate
+cd dorylus/
+```
+
 ### Running Dorylus
 **For Artifact Evaluators** we provide a series of scripts to automatically
 run our experiments.
@@ -56,10 +62,26 @@ following files:
 **Kicking the Tires:**
 To test that everything is configured correctly, please run the command:
 ```
-$./benchmarks/run-reddit-gcn --e=10
+$./benchmarks/run-reddit-gcn --e 10
 ```
 This script will run the Graph Convolutional Network model on the Reddit
 dataset for 10 epochs.
+
+### Common Issues and Their Fixes
+Our scripts run each experiment as an end-to-end set of tasks, meaning we allocate
+a new set of instances for the experiments and also terminate them at the end.
+This helps us to ensure ease of use for you as well as keep our AWS costs low.
+
+We have noticed that on occasion the program will get stuck while shutting down,
+which will stop this process.
+If this is the case, all of the results will already have been produced, so you
+do not need to rerun the experiment.
+However, the instances will still be alive so we ask that you please run the
+command
+```
+./gnnman/terminate-servers
+```
+which will terminate all the `graph` and `weight` servers and reset the cluster.
 
 If this is working properly, please either move on to the **Detailed
 Instructions** section to produce the results for the remaining figures.
@@ -86,18 +108,3 @@ See each of these sections for instructions on how to reproduce results:
 ## [Table 3/Figure 7 - Comparing Performance and Cost of Dorylus Variants](./Table3)
 
 
-# Common Issues and Their Fixes
-Our scripts run each experiment as an end-to-end set of tasks, meaning we allocate
-a new set of instances for the experiments and also terminate them at the end.
-This helps us to ensure ease of use for you as well as keep our AWS costs low.
-
-We have noticed that on occasion the program will get stuck while shutting down,
-which will stop this process.
-If this is the case, all of the results will already have been produced, so you
-do not need to rerun the experiment.
-However, the instances will still be alive so we ask that you please run the
-command
-```
-./gnnman/terminate-servers
-```
-which will terminate all the `graph` and `weight` servers and reset the cluster.
