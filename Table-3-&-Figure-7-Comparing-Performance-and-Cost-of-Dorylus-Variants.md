@@ -62,8 +62,8 @@ asynchrony parameters for lambdas.
 At each step, record the run times and the costs to reproduce the entries in
 the table.
 ```
-./benchmarks/run-reddit-gcn --e 100 --mode cpu
-./benchmarks/run-reddit-gcn --e 100 --mode gpu
+./benchmarks/run-reddit-gcn --e 100 -mode cpu
+./benchmarks/run-reddit-gcn --e 100 -mode gpu
 ```
 
 
@@ -80,23 +80,23 @@ Don't hesitate to reach out if there are questions.
 
 ```
 ./benchmarks/run-amazon-gcn --e 100 --st 0 --s 0
-./benchmarks/run-amazon-gcn --e 100 --mode cpu
-./benchmarks/run-amazon-gcn --e 100 --mode gpu
+./benchmarks/run-amazon-gcn --e 100 -mode cpu
+./benchmarks/run-amazon-gcn --e 100 -mode gpu
 ```
 
 ### Reddit-large
 ```
 ./benchmarks/run-reddit-large-gcn --e 100 --st 0 --s 0
-./benchmarks/run-reddit-large-gcn --e 100 --mode cpu
-./benchmarks/run-reddit-large-gcn --e 100 --mode gpu
+./benchmarks/run-reddit-large-gcn --e 100 -mode cpu
+./benchmarks/run-reddit-large-gcn --e 100 -mode gpu
 ```
 
 
 ### Friendster
 ```
 ./benchmarks/run-friendster-gcn --e 100 --st 0 --s 0
-./benchmarks/run-friendster-gcn --e 100 --mode cpu
-./benchmarks/run-friendster-gcn --e 100 --mode gpu
+./benchmarks/run-friendster-gcn --e 100 -mode cpu
+./benchmarks/run-friendster-gcn --e 100 -mode gpu
 ```
 
 ## GAT
@@ -111,16 +111,16 @@ Therefore, the process is the same as above:
 ### Reddit-small
 ```
 ./benchmarks/run-reddit-gat --e 100 --st 0 --s 0
-./benchmarks/run-reddit-gat --e 100 --mode cpu
-./benchmarks/run-reddit-gat --e 100 --mode gpu
+./benchmarks/run-reddit-gat --e 100 -mode cpu
+./benchmarks/run-reddit-gat --e 100 -mode gpu
 ```
 
 
 ### Amazon
 ```
 ./benchmarks/run-amazon-gat --e 100 --st 0 --s 0
-./benchmarks/run-amazon-gat --e 100 --mode cpu
-./benchmarks/run-amazon-gat --e 100 --mode gpu
+./benchmarks/run-amazon-gat --e 100 -mode cpu
+./benchmarks/run-amazon-gat --e 100 -mode gpu
 ```
 
 
