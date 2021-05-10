@@ -34,7 +34,7 @@ The data collection procedure is similar to that in Step 2.
 When you have finished these steps you will have all the data needed to
 reproduce the first graph of Figure 5 for accuracy on Reddit.
 
-**Update 05/09/2021: Refer to "Understand the ouput" section for reproducing figures and tables.**
+**Update 05/09/2021: Refer to "Understand the ouput" section for details about reproducing figures and tables.**
 
 ## Amazon
 
