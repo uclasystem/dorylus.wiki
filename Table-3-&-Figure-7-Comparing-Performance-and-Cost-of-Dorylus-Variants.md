@@ -71,7 +71,8 @@ the table.
 The process for all the following graphs is similar.
 Run the corresponding benchmark script, for the different backends (commands
 below) and then record the runtime from each in `graphserver-out.txt`.
-Also run `calculate-price.py` to get the cost of training.
+~~Also run `calculate-price.py` to get the cost of training.~~
+**Refer to "understand the ouput" section and Run `parse-graphserver.py` to get the "Time" and "Cost" columns.**
 
 To avoid redundancy, I will report only the benchmark commands that need to
 be run from this point on, however the process is the same as mentioned here.
@@ -104,7 +105,8 @@ run are now running the GAT model.
 Therefore, the process is the same as above:
 1. Run the benchmark script
 2. Note down its runtime for the "Time" column of the table
-3. Run `calculate-price.py` to get the "Cost" column
+3. ~~Run `calculate-price.py` to get the "Cost" column~~
+**Refer to "understand the ouput" section and Run `parse-graphserver.py` to get the "Time" and "Cost" columns.**
 
 ### Reddit-small
 ```
