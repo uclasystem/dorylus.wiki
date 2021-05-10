@@ -52,8 +52,8 @@ To get the output you can pass the `graphserver-out.txt` file for the run
 as input.
 The output will be the cost that was incurred by Lambda threads.
 ```
-python3 calculate-price.py graphserver-out.txt -->
-```
+python3 calculate-price.py graphserver-out.txt
+``` -->
 
 To run the GPU version and CPU version we can repeat the same process but we
 pass the "mode" flag to let Dorylu know to run with a different backend.
